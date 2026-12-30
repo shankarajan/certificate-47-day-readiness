@@ -48,16 +48,9 @@ These limits cover **public** certificates. Certificates from your own internal 
 
 ![Workflow from finding certificates, through an inventory and a check, to automatic renewal](docs/architecture.svg)
 
-```mermaid
-flowchart TD
-    A[Every certificate] --> B{Public?}
-    B -- No --> C[Your own policy applies]
-    B -- Yes --> D{Renewed automatically?}
-    D -- Yes --> E[Confirm the new one is also installed]
-    D -- No --> F{Does the product support ACME<br/>or a managed certificate?}
-    F -- Yes --> G[Automate it]
-    F -- No --> H[Put a proxy or load balancer in front,<br/>or plan a replacement]
-```
+Open and edit in draw.io: [architecture](https://app.diagrams.net/#Uhttps%3A%2F%2Fraw.githubusercontent.com%2Fshankarajan%2Fcertificate-47-day-readiness%2Fmain%2Fdocs%2Farchitecture.drawio) · [workflow](https://app.diagrams.net/#Uhttps%3A%2F%2Fraw.githubusercontent.com%2Fshankarajan%2Fcertificate-47-day-readiness%2Fmain%2Fdocs%2Fworkflow.drawio)
+
+![What to do with each certificate, as a flowchart](docs/workflow.svg)
 
 ## What it checks
 
@@ -121,7 +114,7 @@ certificate-47-day-readiness/
 │   └── __main__.py     the command line
 ├── examples/inventory.csv
 ├── tests/test_cert.py
-├── docs/architecture.svg
+├── docs/               diagrams, as images and editable draw.io files
 └── LICENSE
 ```
 
@@ -140,4 +133,4 @@ Issues and pull requests are welcome. Please leave out real host names and anyth
 
 ## License and trademarks
 
-[MIT](LICENSE). This is an independent project, not affiliated with or endorsed by any organization named here. Product names are trademarks of their owners.
+[MIT](LICENSE). This is an independent project, not affiliated with or endorsed by any organization named here. Diagrams were made with draw.io. Product names and icons belong to their owners.
