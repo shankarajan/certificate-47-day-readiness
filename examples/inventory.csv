@@ -1,0 +1,5 @@
+name,public,issued,expires,renewal,owner
+portal.example.com,yes,2026-07-01,2027-01-10,manual,web-team
+api.example.com,yes,2026-11-20,2027-02-18,auto,platform-team
+vpn.example.com,yes,2026-10-01,2027-04-15,manual,
+intranet.example.com,no,2026-01-10,2028-01-10,manual,identity-team
